@@ -1,0 +1,11 @@
+fastapi>=0.109
+uvicorn[standard]>=0.27
+pydantic>=2.6
+
+numpy>=1.26
+
+optuna>=3.5
+tqdm>=4.66
+loguru>=0.7
+
+pytest>=8.0
